@@ -1,0 +1,90 @@
+Host,OS,Role,Site,Owner,Landscape,LastSeen
+app-erp-01,RHEL 9.4,server,Data centre,ERP team,yes,2026-11-26 00:48:00
+app-erp-02,RHEL 9.4,server,Data centre,ERP team,yes,2026-11-26 06:48:00
+db-report-01,RHEL 8.10,server,Data centre,Data team,yes,2026-11-26 02:02:00
+db-report-02,RHEL 8.10,server,Data centre,Data team,yes,2026-11-25 23:46:00
+db-pg-01,RHEL 9.4,server,Data centre,Data team,yes,2026-11-26 08:38:00
+db-pg-02,RHEL 9.4,server,Data centre,Data team,yes,2026-11-26 05:27:00
+git-01,Ubuntu 24.04 LTS,server,Data centre,DevOps,yes,2026-11-26 04:20:00
+build-01,Ubuntu 22.04 LTS,server,Data centre,DevOps,yes,2026-11-26 05:29:00
+build-02,Ubuntu 22.04 LTS,server,Data centre,DevOps,yes,2026-11-26 06:25:00
+artifact-01,Ubuntu 24.04 LTS,server,Data centre,DevOps,yes,2026-11-26 07:34:00
+analytics-worker-01,RHEL 9.4,server,Data centre,Data team,yes,2026-11-26 01:49:00
+analytics-worker-02,RHEL 9.4,server,Data centre,Data team,yes,2026-11-26 01:25:00
+mon-01,Ubuntu 24.04 LTS,server,Data centre,Linux team,yes,2026-11-26 05:32:00
+mon-02,Ubuntu 24.04 LTS,server,Data centre,Linux team,yes,2026-11-26 08:30:00
+jump-01,RHEL 9.4,server,Data centre,Linux team,yes,2026-11-26 07:30:00
+log-01,RHEL 9.4,server,Data centre,Linux team,yes,2026-11-26 02:03:00
+file-lnx-01,RHEL 9.4,server,Data centre,Linux team,yes,2026-11-26 08:50:00
+backup-proxy-01,Ubuntu 22.04 LTS,server,Data centre,Linux team,yes,2026-11-26 07:50:00
+cad-lic-01,RHEL 8.10,server,Data centre,Engineering,no,2026-11-26 05:57:00
+plm-app-01,RHEL 9.4,server,Data centre,Engineering,yes,2026-11-26 07:08:00
+plm-app-02,RHEL 9.4,server,Data centre,Engineering,yes,2026-11-26 08:09:00
+sim-hpc-01,RHEL 9.4,server,Data centre,Engineering,yes,2026-11-26 04:25:00
+sim-hpc-02,RHEL 9.4,server,Data centre,Engineering,yes,2026-11-26 05:11:00
+sim-hpc-03,RHEL 9.4,server,Data centre,Engineering,yes,2026-11-25 23:43:00
+sim-hpc-04,RHEL 9.4,server,Data centre,Engineering,yes,2026-11-26 05:34:00
+print-lnx-01,Ubuntu 22.04 LTS,server,Data centre,Linux team,no,2026-11-26 07:25:00
+web-dmz-01,Ubuntu 24.04 LTS,server,DMZ,Web team,yes,2026-11-26 08:25:00
+web-dmz-02,Ubuntu 24.04 LTS,server,DMZ,Web team,yes,2026-11-26 01:06:00
+sftp-dmz-01,RHEL 9.4,server,DMZ,Integration team,yes,2026-11-26 02:09:00
+proxy-dmz-01,Ubuntu 24.04 LTS,server,DMZ,Network team,yes,2026-11-26 05:17:00
+mad-ws-001,Ubuntu 24.04 LTS,desktop,Madrid,Engineering,yes,2026-11-26 03:53:00
+mad-ws-002,Ubuntu 24.04 LTS,desktop,Madrid,Engineering,yes,2026-11-26 06:35:00
+mad-ws-003,Ubuntu 24.04 LTS,desktop,Madrid,Engineering,yes,2026-11-25 23:33:00
+mad-ws-004,Ubuntu 24.04 LTS,desktop,Madrid,Engineering,yes,2026-11-26 01:38:00
+mad-ws-005,Ubuntu 24.04 LTS,desktop,Madrid,Engineering,yes,2026-11-26 02:48:00
+mad-ws-006,Ubuntu 24.04 LTS,desktop,Madrid,Engineering,yes,2026-11-26 00:14:00
+mad-ws-007,Ubuntu 24.04 LTS,desktop,Madrid,Engineering,yes,2026-11-26 03:41:00
+mad-ws-008,Ubuntu 24.04 LTS,desktop,Madrid,Engineering,yes,2026-11-26 02:43:00
+mad-ws-009,Ubuntu 24.04 LTS,desktop,Madrid,Engineering,yes,2026-11-26 00:37:00
+mad-ws-010,Ubuntu 24.04 LTS,desktop,Madrid,Engineering,yes,2026-11-26 00:04:00
+mad-ws-011,Ubuntu 24.04 LTS,desktop,Madrid,Engineering,yes,2026-11-26 05:52:00
+mad-ws-012,Ubuntu 24.04 LTS,desktop,Madrid,Engineering,yes,2026-11-26 08:04:00
+mad-ws-013,Ubuntu 24.04 LTS,desktop,Madrid,Engineering,yes,2026-11-26 08:54:00
+mad-ws-014,Ubuntu 24.04 LTS,desktop,Madrid,Engineering,yes,2026-11-26 04:59:00
+mad-ws-015,Ubuntu 24.04 LTS,desktop,Madrid,Engineering,yes,2026-11-26 00:59:00
+mad-ws-016,Ubuntu 24.04 LTS,desktop,Madrid,Engineering,yes,2026-11-26 06:11:00
+mad-ws-017,Ubuntu 24.04 LTS,desktop,Madrid,Engineering,yes,2026-11-26 05:17:00
+mad-ws-018,Ubuntu 24.04 LTS,desktop,Madrid,Engineering,yes,2026-11-26 05:11:00
+mad-ws-019,Ubuntu 24.04 LTS,desktop,Madrid,Engineering,yes,2026-11-26 07:58:00
+mad-ws-020,Ubuntu 24.04 LTS,desktop,Madrid,Engineering,yes,2026-11-26 04:08:00
+mad-ws-021,Ubuntu 24.04 LTS,desktop,Madrid,Engineering,yes,2026-11-26 05:13:00
+mad-ws-022,Ubuntu 24.04 LTS,desktop,Madrid,Engineering,yes,2026-11-26 04:44:00
+mad-ws-023,Ubuntu 24.04 LTS,desktop,Madrid,Engineering,yes,2026-11-26 08:25:00
+mad-ws-024,Ubuntu 24.04 LTS,desktop,Madrid,Engineering,yes,2026-11-26 03:45:00
+mad-ws-025,Ubuntu 24.04 LTS,desktop,Madrid,Engineering,yes,2026-11-26 07:01:00
+mad-ws-026,Ubuntu 24.04 LTS,desktop,Madrid,Engineering,yes,2026-11-26 06:15:00
+mad-ws-027,Ubuntu 24.04 LTS,desktop,Madrid,Engineering,yes,2026-11-17 06:00:00
+mad-ws-028,Ubuntu 24.04 LTS,desktop,Madrid,Engineering,yes,2026-11-26 05:07:00
+mad-ws-029,Ubuntu 24.04 LTS,desktop,Madrid,Engineering,yes,2026-11-25 23:13:00
+mad-ws-030,Ubuntu 24.04 LTS,desktop,Madrid,Engineering,yes,2026-11-26 04:53:00
+bio-ws-001,Ubuntu 24.04 LTS,desktop,Bilbao,Engineering,yes,2026-11-26 04:47:00
+bio-ws-002,Ubuntu 24.04 LTS,desktop,Bilbao,Engineering,yes,2026-11-26 06:23:00
+bio-ws-003,Ubuntu 24.04 LTS,desktop,Bilbao,Engineering,yes,2026-11-26 04:31:00
+bio-ws-004,Ubuntu 24.04 LTS,desktop,Bilbao,Engineering,yes,2026-11-26 01:41:00
+bio-ws-005,Ubuntu 24.04 LTS,desktop,Bilbao,Engineering,yes,2026-11-26 01:20:00
+bio-ws-006,Ubuntu 24.04 LTS,desktop,Bilbao,Engineering,yes,2026-11-26 03:48:00
+bio-ws-007,Ubuntu 24.04 LTS,desktop,Bilbao,Engineering,yes,2026-11-26 02:34:00
+bio-ws-008,Ubuntu 24.04 LTS,desktop,Bilbao,Engineering,yes,2026-11-26 06:01:00
+bio-ws-009,Ubuntu 24.04 LTS,desktop,Bilbao,Engineering,yes,2026-11-26 04:15:00
+bio-ws-010,Ubuntu 24.04 LTS,desktop,Bilbao,Engineering,yes,2026-11-26 06:16:00
+bio-ws-011,Ubuntu 24.04 LTS,desktop,Bilbao,Engineering,yes,2026-11-26 05:52:00
+bio-ws-012,Ubuntu 24.04 LTS,desktop,Bilbao,Engineering,yes,2026-11-26 03:50:00
+bio-ws-013,Ubuntu 24.04 LTS,desktop,Bilbao,Engineering,yes,2026-11-26 08:10:00
+bio-ws-014,Ubuntu 24.04 LTS,desktop,Bilbao,Engineering,yes,2026-11-26 06:45:00
+bio-ws-015,Ubuntu 24.04 LTS,desktop,Bilbao,Engineering,yes,2026-11-26 08:01:00
+bio-ws-016,Ubuntu 24.04 LTS,desktop,Bilbao,Engineering,yes,2026-11-26 07:02:00
+lt-eng-001,Ubuntu 24.04 LTS,laptop,Madrid,Engineering,yes,2026-11-26 06:53:00
+lt-eng-002,Ubuntu 24.04 LTS,laptop,Bilbao,Engineering,yes,2026-11-26 00:13:00
+lt-eng-003,Ubuntu 22.04 LTS,laptop,Madrid,Engineering,yes,2026-11-26 07:58:00
+lt-eng-004,Ubuntu 24.04 LTS,laptop,Bilbao,Engineering,yes,2026-11-07 06:00:00
+lt-eng-005,Ubuntu 24.04 LTS,laptop,Madrid,Engineering,yes,2026-11-26 03:14:00
+lt-eng-006,Ubuntu 22.04 LTS,laptop,Bilbao,Engineering,yes,2026-11-25 23:20:00
+lt-eng-007,Ubuntu 24.04 LTS,laptop,Madrid,Engineering,yes,2026-11-26 04:39:00
+lt-eng-008,Ubuntu 24.04 LTS,laptop,Bilbao,Engineering,yes,2026-11-26 01:42:00
+lt-eng-009,Ubuntu 22.04 LTS,laptop,Madrid,Engineering,yes,2026-11-14 06:00:00
+lt-eng-010,Ubuntu 24.04 LTS,laptop,Bilbao,Engineering,yes,2026-11-26 08:10:00
+lt-eng-011,Ubuntu 24.04 LTS,laptop,Madrid,Engineering,yes,2026-11-26 00:31:00
+lt-eng-012,Ubuntu 22.04 LTS,laptop,Bilbao,Engineering,yes,2026-11-26 03:30:00
+lab-ws-03,Ubuntu 24.04 LTS,desktop,Madrid,Engineering,yes,2026-11-26 00:08:00

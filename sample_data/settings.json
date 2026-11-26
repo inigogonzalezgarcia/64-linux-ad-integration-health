@@ -1,0 +1,30 @@
+{
+  "organisation": "Litware Engineering",
+  "review": "2026-11-26 09:00:00",
+  "join_roles": [
+    "server",
+    "desktop",
+    "laptop"
+  ],
+  "report_days": 2,
+  "seen_days": 7,
+  "stale_days": 90,
+  "machine_pwd_days": 60,
+  "kerberos_skew": 300,
+  "warn_offset": 60,
+  "ntp_sources": [
+    "dc01",
+    "dc02",
+    "dc03",
+    "ntp.corp.litware.example"
+  ],
+  "sudo_max": 15,
+  "score_amber": 95,
+  "score_red": 85,
+  "previous_score": 91.8,
+  "owners": {
+    "linux": "Iván Castro (Linux)",
+    "identity": "Elena Ramos (Identity)",
+    "network": "Hugo Serrano (Network)"
+  }
+}
