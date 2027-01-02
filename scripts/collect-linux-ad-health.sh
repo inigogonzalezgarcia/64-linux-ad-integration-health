@@ -79,7 +79,8 @@ sudo_groups="" local_sudo=""
 files=$(ls /etc/sudoers /etc/sudoers.d/* 2>/dev/null)
 if [ -n "$files" ]; then
     lines=$(grep -hEv '^\s*(#|Defaults|$|@include|Cmnd_Alias|Host_Alias|Runas_Alias|User_Alias)' $files 2>/dev/null)
-    sudo_groups=$(printf '%s\n' "$lines" | awk '$1 ~ /^%/ {g=$1; sub(/^%/, "", g); gsub(/\\ /, " ", g); print g}' \
+    # a space inside a name is written "\ " in sudoers (%domain\ users@...): keep it as one field
+    sudo_groups=$(printf '%s\n' "$lines" | sed 's/\\ /\x01/g' | awk '$1 ~ /^%/ {g=$1; sub(/^%/, "", g); gsub(/\001/, " ", g); print g}' \
         | grep -vxE 'sudo|wheel|admin' | sort -u | paste -sd';' -)
     local_sudo=$(printf '%s\n' "$lines" | awk '$1 !~ /^%/ && $1 != "root" && $1 != "" {print $1}' | while read -r u; do
         getent passwd "$u" 2>/dev/null | awk -F: '$3 >= 1000 && $1 !~ /@/ {print $1}'; done | sort -u | paste -sd';' -)
